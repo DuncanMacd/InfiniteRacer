@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --arcade-bg: #0f1117;
+  --arcade-bezel: #181c26;
+  --arcade-border: #2a3142;
+  --sky-primary: #246bff;
+  --hud-top: #ff8a9b;
+  --hud-time: #ffe600;
+  --hud-gate: #6bff4e;
+  --kerb-red: #e11d1d;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--arcade-bg);
+    font-family: 'Chakra Petch', system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+}
+
+.font-arcade {
+  font-family: 'Press Start 2P', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-ui {
+  font-family: 'Chakra Petch', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.pixel-canvas {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.touch-control {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-arcade-blink {
+    animation: none !important;
+  }
+}

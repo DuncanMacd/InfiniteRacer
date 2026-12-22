@@ -1,0 +1,6 @@
+{
+  "name": "Apex Position",
+  "description": "A retro Pole Position-inspired infinite arcade racer with pseudo-3D curved tracks, red-and-white edge kerbs, parallax mountain horizons, 90-second time gates, synthesized arcade audio, and PC keyboard plus mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
